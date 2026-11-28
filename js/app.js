@@ -832,19 +832,19 @@
   /* ------------------------------------------------------------------
      Thème clair / sombre
      ------------------------------------------------------------------ */
+  // Clair par défaut à l'arrivée ; sombre seulement si on l'a choisi avec le bouton.
   function applyTheme(t) {
-    if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
-    else document.documentElement.removeAttribute("data-theme");
+    t = t === "dark" ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", t);
     var b = $("#theme-btn");
-    if (b) { b.setAttribute("aria-label", "Thème : " + (t === "light" ? "clair" : t === "dark" ? "sombre" : "automatique")); b.title = b.getAttribute("aria-label"); }
+    if (b) { b.setAttribute("aria-label", t === "dark" ? "Passer en thème clair" : "Passer en thème sombre"); b.title = b.getAttribute("aria-label"); }
   }
   applyTheme(Store.data.prefs.theme);
   var tb = $("#theme-btn");
   if (tb) tb.addEventListener("click", function () {
-    var cur = Store.data.prefs.theme;
-    var next = !cur ? "dark" : cur === "dark" ? "light" : "";
+    var next = Store.data.prefs.theme === "dark" ? "light" : "dark";
     Store.data.prefs.theme = next; Store.save(); applyTheme(next);
-    toast(next === "dark" ? "Thème sombre" : next === "light" ? "Thème clair" : "Thème automatique (système)");
+    toast(next === "dark" ? "Thème sombre" : "Thème clair");
   });
 
   if (!SUBJECTS.length) {
