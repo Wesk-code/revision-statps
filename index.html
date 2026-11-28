@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Révisions L3 STAPS</title>
+  <meta name="description" content="Application de révision personnelle pour la Licence 3 Management du sport : économie du sport, comptabilité, droit institutionnel.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Révisions">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="entete">
+    <div class="wrap entete-in">
+      <a class="marque" href="#">
+        <span class="logo" aria-hidden="true">
+          <svg viewBox="0 0 34 34" width="34" height="34"><path d="M8 25c5-1 9-5 12-13" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><circle cx="24" cy="10" r="3.4" fill="#F9D601"/></svg>
+        </span>
+        <span class="marque-txt"><strong>Révisions</strong><small>L3 Management du sport</small></span>
+      </a>
+      <button class="icone-btn" id="theme-btn" type="button" aria-label="Changer de thème">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap" id="app">
+    <p class="vide">Chargement des révisions…</p>
+  </main>
+
+  <footer class="pied">
+    <div class="wrap">Outil de révision personnel, gratuit et sans publicité. Ta progression reste dans ce navigateur. Contenus à vérifier avec tes supports de cours.</div>
+  </footer>
+
+  <!-- Contenus : un fichier par matière (modifiables) -->
+  <script src="data/economie.js"></script>
+  <script src="data/comptabilite.js"></script>
+  <script src="data/droit.js"></script>
+  <!-- Application -->
+  <script src="js/app.js"></script>
+</body>
+</html>
